@@ -137,14 +137,14 @@ export const useAppStore = create<AppState>()(
       setMode: (mode) => set({ mode }),
       toggleMode: () => set((s) => ({ mode: s.mode === "os" ? "explore" : "os", overlay: null })),
 
-      theme: "golden",
+      theme: "retro",
       setTheme: (theme) =>
         set((s) => ({
           theme,
           overlay: null,
           themesVisited: s.themesVisited.includes(theme) ? s.themesVisited : [...s.themesVisited, theme],
         })),
-      themesVisited: ["golden"],
+      themesVisited: ["retro"],
 
       volume: 0,
       setVolume: (volume) => set({ volume }),
@@ -329,10 +329,11 @@ export const useAppStore = create<AppState>()(
     }),
     {
       name: "portfolios-settings",
-      version: 2,
+      version: 3,
       // v1 shipped with music at 12% by default. The revamp starts everyone muted, so
       // reset volume once for returning visitors too; old single-theme wallpaper ids
-      // don't map onto the new per-theme sets, so they're dropped.
+      // don't map onto the new per-theme sets, so they're dropped. v3 made Retro 98 the
+      // default desktop, so everyone lands on it once; a later switch sticks.
       migrate: (persisted, version) => {
         const p = (persisted ?? {}) as Record<string, unknown>;
         if (version < 2) {
@@ -340,8 +341,10 @@ export const useAppStore = create<AppState>()(
             volume: 0,
             disable3D: Boolean(p.disable3D),
             customWallpaper: null,
+            theme: "retro",
           };
         }
+        if (version < 3) return { ...p, theme: "retro" };
         return p;
       },
       partialize: (s) => ({

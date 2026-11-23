@@ -7,11 +7,11 @@ import { useAppStore, type ThemeId } from "@/store/useAppStore";
 import BootScreen from "./BootScreen";
 import Effects from "./Effects";
 import Toasts from "./Toasts";
-import GoldenShell from "@/themes/golden/GoldenShell";
+import RetroShell from "@/themes/retro/RetroShell";
 
-// Golden Gate is the default and ships in the main bundle; the other desktops load on
+// Retro 98 is the default and ships in the main bundle; the other desktops load on
 // first switch so the default experience doesn't pay for them.
-const RetroShell = dynamic(() => import("@/themes/retro/RetroShell"), { ssr: false });
+const GoldenShell = dynamic(() => import("@/themes/golden/GoldenShell"), { ssr: false });
 const HyprShell = dynamic(() => import("@/themes/hypr/HyprShell"), { ssr: false });
 
 const WELCOME: Record<ThemeId, string> = {

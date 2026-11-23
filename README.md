@@ -21,8 +21,8 @@ system's own boot sequence.
 
 | Desktop | Look | Details |
 | --- | --- | --- |
-| **Golden Gate** (default) | macOS 27-style, frosted Liquid Glass | Menu bar with logo menu and Control Center, Spotlight (<kbd>⌘K</kbd>), a magnifying Dock with adjustable size, traffic-light windows that minimize into the Dock |
-| **Retro 98** | Pixel-perfect late-90s desktop | Bevelled windows, taskbar with a Start menu (Programs, Find, Switch Desktop, Shut Down), 16×16 pixel icons, BIOS POST boot, optional CRT scanlines |
+| **Golden Gate** | macOS 27-style, frosted Liquid Glass | Menu bar with logo menu and Control Center, Spotlight (<kbd>⌘K</kbd>), a magnifying Dock with adjustable size, traffic-light windows that minimize into the Dock |
+| **Retro 98** (default) | Pixel-perfect late-90s desktop | Bevelled windows, taskbar with a Start menu (Programs, Find, Switch Desktop, Shut Down), 16×16 pixel icons, BIOS POST boot, optional CRT scanlines |
 | **Hyprland** | Riced Linux tiling WM | Dwindle tiling, Waybar, five workspaces, rofi-style launcher, systemd boot log, keyboard-driven |
 
 Hyprland keybinds use <kbd>Alt</kbd> in place of Super, since browsers swallow the Super key:
