@@ -11,6 +11,19 @@ on phones and lower-end desktops.
 
 **Live:** [pradyum.vercel.app](https://pradyum.vercel.app)
 
+![Retro 98 desktop with the About Me window open](docs/screenshots/retro-desktop.png)
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/retro-start-menu.png" alt="Retro 98 Start menu with Programs, Find, Switch Desktop and Shut Down"></td>
+    <td><img src="docs/screenshots/retro-terminal.png" alt="Command Prompt running whoami and neofetch"></td>
+  </tr>
+  <tr>
+    <td align="center">Start menu</td>
+    <td align="center">Command Prompt</td>
+  </tr>
+</table>
+
 ## Features
 
 ### Three desktops, one set of apps

@@ -392,14 +392,14 @@ export default function TerminalApp() {
 
   const palette =
     theme === "retro"
-      ? { bg: "#000", fg: "#c0c0c0", accent: "#fff", err: "#ff5555", dim: "#808080", prompt: "#c0c0c0", font: "var(--font-pixelify)" }
+      ? { bg: "#000", fg: "#c0c0c0", accent: "#fff", err: "#ff5555", dim: "#808080", prompt: "#c0c0c0", font: "var(--font-vt323), 'Courier New', monospace" }
       : theme === "hypr"
         ? { bg: "transparent", fg: "#cdd6f4", accent: "#89dceb", err: "#f38ba8", dim: "#6c7086", prompt: "#a6e3a1", font: "var(--font-jetbrains)" }
         : { bg: "transparent", fg: "#e8e8ea", accent: "#e8e8ea", err: "#ff6b6b", dim: "rgba(255,255,255,.45)", prompt: "#e8e8ea", font: "var(--font-geist-mono)" };
 
   return (
     <div
-      className="flex flex-col h-full text-[13px] p-3 leading-[1.55]"
+      className={`flex flex-col h-full p-3 ${theme === "retro" ? "text-[18px] leading-[1.25]" : "text-[13px] leading-[1.55]"}`}
       style={{ background: palette.bg, color: palette.fg, fontFamily: palette.font }}
       onClick={() => {
         if (!window.getSelection()?.toString()) inputRef.current?.focus();
